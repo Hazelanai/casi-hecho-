@@ -1,0 +1,127 @@
+=====================================
+Carrera 1
+Fecha: Tue Nov 25 10:40:58 2025Ganador: Hazel
+1#: Hazel | Puntaje: 4
+2#: Luis | Puntaje: 2
+=====================================
+=====================================
+Carrera 2
+Fecha: Tue Nov 25 10:41:06 2025Ganador: Luis
+1#: Luis | Puntaje: 2
+2#: Hazel | Puntaje: 4
+=====================================
+=====================================
+Carrera 3
+Fecha: Tue Nov 25 10:41:14 2025Ganador: Luis
+1#: Luis | Puntaje: 2
+2#: Hazel | Puntaje: 4
+=====================================
+====== Estadisticas de jugadores ======
+Jugador: Hazel
+  Simbolo: H
+  Victorias: 1
+  Empates: 0
+  Derrotas: 2
+  Carreras jugadas: 3
+--------------------------
+Jugador: Luis
+  Simbolo: L
+  Victorias: 2
+  Empates: 0
+  Derrotas: 1
+  Carreras jugadas: 3
+--------------------------
+=====================================
+Carrera 1
+Fecha: Tue Nov 25 10:43:14 2025Ganador: Cris
+1#: Cris | Puntaje: 2
+2#: Hazel | Puntaje: 6
+3#: Luis | Puntaje: 4
+=====================================
+=====================================
+Carrera 2
+Fecha: Tue Nov 25 10:43:22 2025Ganador: Empate
+1#: Luis | Puntaje: 4
+2#: Cris | Puntaje: 2
+3#: Hazel | Puntaje: 6
+=====================================
+====== Estadisticas de jugadores ======
+Jugador: Hazel
+  Simbolo: H
+  Victorias: 0
+  Empates: 0
+  Derrotas: 2
+  Carreras jugadas: 2
+--------------------------
+Jugador: Luis
+  Simbolo: L
+  Victorias: 0
+  Empates: 1
+  Derrotas: 1
+  Carreras jugadas: 2
+--------------------------
+Jugador: Cris
+  Simbolo: C
+  Victorias: 1
+  Empates: 1
+  Derrotas: 0
+  Carreras jugadas: 2
+--------------------------
+=====================================
+Carrera 6
+Fecha: Tue Nov 25 11:01:30 2025
+Ganador: Hazel
+1#: Hazel | Puntaje: 4
+2#: Tom | Puntaje: 2
+=====================================
+=====================================
+Carrera 7
+Fecha: Tue Nov 25 11:01:37 2025
+Ganador: Tom
+1#: Tom | Puntaje: 4
+2#: Hazel | Puntaje: 2
+=====================================
+====== Estadisticas de jugadores ======
+Jugador: Hazel
+  Simbolo: H
+  Victorias: 1
+  Empates: 0
+  Derrotas: 1
+  Carreras jugadas: 2
+--------------------------
+Jugador: Tom
+  Simbolo: T
+  Victorias: 1
+  Empates: 0
+  Derrotas: 1
+  Carreras jugadas: 2
+--------------------------
+=====================================
+Carrera 8
+Fecha: Tue Nov 25 11:02:52 2025
+Ganador: Hazel
+1#: Hazel | Puntaje: 4
+2#: Tom | Puntaje: 2
+=====================================
+=====================================
+Carrera 9
+Fecha: Tue Nov 25 11:03:14 2025
+Ganador: Tom
+1#: Tom | Puntaje: 4
+2#: Hazel | Puntaje: 2
+=====================================
+====== Estadisticas de jugadores ======
+Jugador: Hazel
+  Simbolo: H
+  Victorias: 1
+  Empates: 0
+  Derrotas: 1
+  Carreras jugadas: 2
+--------------------------
+Jugador: Tom
+  Simbolo: T
+  Victorias: 1
+  Empates: 0
+  Derrotas: 1
+  Carreras jugadas: 2
+--------------------------
